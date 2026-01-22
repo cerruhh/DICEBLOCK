@@ -1,0 +1,7 @@
+services:
+  dice-block-discord:
+    build: .
+    container_name: dice-block-discord
+    restart: unless-stopped
+    volumes:
+      - ./data:/app/data  # optional for persistence if needed
